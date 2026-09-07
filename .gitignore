@@ -1,0 +1,15 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# VS Code 配置（个人偏好文件不进仓库）
+.vscode/
+
+# 一次性课程练习（不参与版本管理）
+practice/
+data structure/
